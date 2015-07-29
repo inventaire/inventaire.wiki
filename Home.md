@@ -9,4 +9,4 @@ Welcome to the inventaire wiki!
 * [[German]] 
 * [[French]] 
 
-#[Q&A]
+#[[Q&A]]
