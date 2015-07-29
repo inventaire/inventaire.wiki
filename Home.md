@@ -5,8 +5,10 @@ Welcome to the inventaire wiki!
 * [[SCSS]] 
 * [[Handlebars]] 
 
-#Translation Guidelines
-* [[German]] 
-* [[French]] 
+#Internationalization (i18n)
+* [[How to contribute to translations|Internationalization]]
+* Translation Guidelines
+  * [[German]] 
+  * [[French]] 
 
 #[[Q&A]]
