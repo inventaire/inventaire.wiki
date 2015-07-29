@@ -9,7 +9,7 @@ For the second options, a few things you need to now before starting:
 ###In the [server i18n branch](https://github.com/inventaire/inventaire/tree/i18n)
 Here are the strings for emails templates: you just need to edit the values for your language of predilection.
 
-###In the [client i18n branch](https://github.com/maxlath/inventaire-client/tree/i18n)
+###In the [client i18n branch](https://github.com/inventaire/inventaire-client/tree/i18n)
 you will find three subfolders:
 
 ####fullkey
@@ -31,14 +31,16 @@ You don't need to edit those as those files are generated from wikidata api, but
 
 ####i18n file generation and archives
 *i18n file generation is a bit hacky, but you don't need to understand the full process if you just want to edit a language file*
-Lang files are updated using the [https://github.com/maxlath/inventaire-client/blob/master/scripts/generate_lang_json.coffee](generate_lang_json) script: it takes the language files (fullkey, shortkeys and wikidata) as first source, then fills the holes with the English values.
+Lang files are updated using the [https://github.com/inventaire/inventaire-client/blob/master/scripts/generate_lang_json.coffee](generate_lang_json) script: it takes the language files (fullkey, shortkeys and wikidata) as first source, then fills the holes with the English values.
 It outputs 7 files per languages:
 - a `dist/xx.json` file with all the key / value pairs needed by the website at the moment
 - updated versions of `src/fullkey/xx.json`, `src/shortkey/xx.json`, and `src/wikidata/xx.json` where keys not found in the reference file (the English version) were removed and keys not found in this file were added with value `null`.
 - updated versions of `src/fullkey/archived/xx.json`, `src/shortkey/archived/xx.json`, and `src/wikidata/archived/xx.json`, gathering non-null keys that were removed. Those key may come back in the game if the key reappears in the reference file.
 
 ####currently active languages
-- English (en - reference files): [fullkeys](https://github.com/maxlath/inventaire-client/blob/i18n/src/fullkeys/en.json), [shortkeys](https://github.com/maxlath/inventaire-client/blob/i18n/src/shortkey/en.json)
-- French (fr): [fullkeys](https://github.com/maxlath/inventaire-client/blob/i18n/src/fullkeys/fr.json), [shortkeys](https://github.com/maxlath/inventaire-client/blob/i18n/src/shortkey/fr.json)
+- English (en - reference files): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/en.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/en.json)
+- French (fr): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/fr.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/fr.json)
+- French (fr): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/fr.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/fr.json)
+- German (de): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/de.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/de.json)
 
-*start a new language by adding missing values in its [fullkeys](https://github.com/maxlath/inventaire-client/blob/i18n/src/fullkeys) or [shortkeys](https://github.com/maxlath/inventaire-client/blob/i18n/src/shortkey) file*
+*start a new language by adding missing values in its [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys) or [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey) file*
