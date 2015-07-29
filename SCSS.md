@@ -1,4 +1,4 @@
 WIP
 
 ###inspiration
-*[https://github.com/bevacqua/css CSS: The Good Parts]
+* [The Good Parts](https://github.com/bevacqua/css CSS)
