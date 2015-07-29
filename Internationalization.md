@@ -1,9 +1,9 @@
-Want to help translating Inventaire in your language?
+Want to help translating Inventaire in your language? Awesome!!
 Two options:
-* nice to non-developers: join one or several languages team on [the Inventaire project on Transifex](https://www.transifex.com/projects/p/inventaire_live)
-* for git and json experts: edit raw json files
+* **nice to non-developers**: join one or several languages team on [the Inventaire project on Transifex](https://www.transifex.com/projects/p/inventaire_live)
+* **for git and json experts**: edit raw json files
 
-If you choose the first option, you are all good and ready!
+If you chose the first option, you are all good and ready!
 For the second options, a few things you need to now before starting:
 
 ###In the [server i18n branch](https://github.com/inventaire/inventaire/tree/i18n)
