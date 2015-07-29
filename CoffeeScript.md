@@ -1,0 +1,1 @@
+* Prefer code readability over cleverness
