@@ -1,5 +1,9 @@
 Welcome to the inventaire wiki!
 
+#Code of conduct
+* be a nice human being
+* we are all learning: please do errors rather than not trying, please be nice and helpful to those who do errors
+
 #Code Guidelines
 * [[CoffeeScript]] 
 * [[SCSS]] 
