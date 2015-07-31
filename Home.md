@@ -9,6 +9,9 @@ Welcome to the inventaire wiki!
 * [[SCSS]] 
 * [[Handlebars]] 
 
+#New Contributors
+a set of issues are flaged as [doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors), specially selected to help you ramp up in the project! 
+
 #Internationalization (i18n)
 * [[How to contribute to translations|Internationalization]]
 * Translation Guidelines
