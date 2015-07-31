@@ -7,7 +7,7 @@ What is missing:
 * documenting the different endpoints
 * refactoring what might be inconsistent
 * API specific authentification for private routes:
-  You can already query those routes passing your session cookies data, bot that's not really nice. Implementing new authentifaction mechanism should be pretty straightforward thank to passportjs.
+  You can already query those routes passing your session cookies data, bot that's not really nice. Implementing new authentifaction mechanisms should be pretty straightforward thank to passportjs.
   Candidates:
     * Basic Auth
     * Oauth
