@@ -18,6 +18,8 @@ a set of issues are flaged as doable by new contributors specially selected to h
 * [[How to contribute to translations|Internationalization]]
 * Translation Guidelines
   * [[German]] 
-  * [[French]] 
+  * [[French]]
+
+#[[API documentation|API]]
 
 #[[Q&A]]
