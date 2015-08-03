@@ -20,7 +20,7 @@ user_.getUserId(req)
 ### Partials
 Prefer `items_.delete.bind(null, id, rev)` over `_.partial(items_.delete, id, rev)` 
 
-It makes promises flows a more explicit summary, by highlighting the function used instead of the fact it is a partial
+It makes promises flows a more explicit summary by highlighting the function used instead of the fact it is a partial
 
 ### Higher-order functions
 Functions returning functions should have their name capitalized. 
