@@ -7,7 +7,7 @@ For the rest, we are largely following those guidelines & conventions:
 ## Project specificities
 
 ### Promises
-Uses promises flow as a clean summary of functions called, using partials functions.
+Uses promises flow as a clean summary of the functions called, using partials functions.
 
 ```javascript
 user_.getUserId(req)
