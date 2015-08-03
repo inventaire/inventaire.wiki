@@ -1,4 +1,5 @@
-Welcome to the inventaire wiki!
+#Welcome to the inventaire wiki!
+![inventaire](http://cdn.filter.to/560x560g/img.inventaire.io/inventaire-sarah-buckley-6117998074-CC-BY-banner.jpg)
 
 ##Code of conduct
 * be a nice human being
