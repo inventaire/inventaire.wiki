@@ -11,3 +11,8 @@ What is missing:
   Candidates:
     * Basic Auth
     * Oauth
+
+## General principle
+the endpoints in the [route](https://github.com/inventaire/inventaire/blob/master/server/controllers/routes.coffee) file split in two categories:
+* **public**: those of the form `/api/somedomain/public`: accessible without being authentificated
+* **private**: those of the form `/api/somedomain`: requiring to be authentificated (currently, only possible through session cookies)
