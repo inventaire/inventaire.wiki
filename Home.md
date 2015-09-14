@@ -15,10 +15,7 @@ a set of issues are flaged as doable by new contributors specially selected to h
 * [server issues doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors)
 * [client issues doable by new contributors](https://github.com/inventaire/inventaire-client/labels/doable%20by%20new%20contributors)
 
-##External Contributions wishlist
-Contributions to other projects that would help or improve Inventaire:
-###Wikidata
-* [Wikidata Game] help find the missing data for [books without author|http://tools.wmflabs.org/wikidata-game/#mode=no_author]
+##[[External Contributions wishlist|wishlist]]
 
 ##Internationalization (i18n)
 * [[How to contribute to translations|Internationalization]]
