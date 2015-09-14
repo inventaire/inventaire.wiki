@@ -15,6 +15,8 @@ a set of issues are flaged as doable by new contributors specially selected to h
 * [server issues doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors)
 * [client issues doable by new contributors](https://github.com/inventaire/inventaire-client/labels/doable%20by%20new%20contributors)
 
+##[[External Contributions wishlist|wishlist]]
+
 ##Internationalization (i18n)
 * [[How to contribute to translations|Internationalization]]
 * Translation Guidelines
