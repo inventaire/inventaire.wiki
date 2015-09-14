@@ -6,3 +6,7 @@ Contributions to other open source projects that would help Inventaire developme
 ###Node-Zoom
 a lib to use the [z39.50](https://fr.wikipedia.org/wiki/Z39.50) protocol in node
 * I can't make it work so [I opened an issue](https://github.com/poying/node-zoom/issues/8)
+
+###Import tools
+there is a need for tools to [import books collections from other tools](https://github.com/inventaire/inventaire/issues/43), is there any pre-existing work on converting from one schema to the other?
+If not, tools to import collections to Inventaire could be started out of the Inventaire projects using the [[API]](?)
