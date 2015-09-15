@@ -10,3 +10,6 @@ a lib to use the [z39.50](https://en.wikipedia.org/wiki/Z39.50) protocol in node
 ###Import tools
 there is a need for tools to [import books collections from other tools](https://github.com/inventaire/inventaire/issues/43), is there any pre-existing work on converting from one schema to the other?
 If not, tools to import collections to Inventaire could be started out of the Inventaire projects using the [[API]](?)
+
+###Browser addons
+* update [Amazon-Killer](https://github.com/elliotlepers/Amazon-Killer) with inventaire.io links. It could actually be very simple given the url structure: [https://inventaire.io/entity/isbn:9782021119855](https://inventaire.io/entity/isbn:9782021119855)
