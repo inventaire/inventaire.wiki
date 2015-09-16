@@ -1,7 +1,7 @@
 Out of [contributions to Inventaire](https://github.com/inventaire/inventaire/wiki#new-contributors) itself, here are contributions to other open source projects that would help Inventaire development or improve the data:
 
 ###Wikidata
-* see [[data]]
+* [Wikidata Game](http://tools.wmflabs.org/wikidata-game/): help find the missing data for [books without author](http://tools.wmflabs.org/wikidata-game/#mode=no_author)
 
 ###Node-Zoom
 a lib to use the [z39.50](https://en.wikipedia.org/wiki/Z39.50) protocol in node, that could help Inventaire access libraries data
