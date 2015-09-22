@@ -7,7 +7,6 @@ Both are [queried by text or ISBN](https://github.com/inventaire/inventaire/blob
 Currently, [the country parameter is set to 'US'](https://github.com/inventaire/inventaire/blob/master/server/lib/books.coffee), thus the current US-friendly/Rest-of-the-world-meeh results. It could be solved by passing the user IP to Google, but this would open privacy issues.
 
 Possible other data source to-be-integrated (help welcome):
-- [openlibrary.org](http://openlibrary.org/)
 - [BNF](http://data.bnf.fr/)
 - [WorldCat](http://www.worldcat.org)
 - A future Wikidata of Things? :D
