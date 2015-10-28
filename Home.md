@@ -11,7 +11,7 @@
 * [[Handlebars]] 
 
 ##New Contributors
-a set of issues are flaged as doable by new contributors specially selected to help you ramp up in the project!
+a set of issues are flaged as doable by new contributors to help you ramp up in the project!
 * [server issues doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors)
 * [client issues doable by new contributors](https://github.com/inventaire/inventaire-client/labels/doable%20by%20new%20contributors)
 
