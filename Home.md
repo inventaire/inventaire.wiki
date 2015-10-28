@@ -11,11 +11,14 @@
 * [[Handlebars]] 
 
 ##New Contributors
-a set of issues are flaged as doable by new contributors to help you ramp up in the project!
+A set of issues are flaged as doable by new contributors to help you ramp up in the project!
 * [server issues doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors)
 * [client issues doable by new contributors](https://github.com/inventaire/inventaire-client/labels/doable%20by%20new%20contributors)
 
-if you're not familiar with javascript, I would recommend you to have a look to those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md). The project actually uses [Coffeescript](http://coffeescript.org/) but _it's just javascript_: you need to know javascript first, then learn how Coffeescript makes writing JS easier
+If you're not familiar with javascript, I would recommend you to have a look to those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md). The project actually uses [Coffeescript](http://coffeescript.org/) but _it's just javascript_: you need to know javascript first, then learn how Coffeescript makes writing JS easier
+
+See the readme for [installation instructions](https://github.com/inventaire/inventaire#installation).
+If you don't have nodejs and npm installed yet, I recommend you to install it using [nvm](https://github.com/creationix/nvm)
 
 ##Internationalization (i18n)
 * [[How to contribute to translations|Internationalization]]
