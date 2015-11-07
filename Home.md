@@ -23,6 +23,7 @@ If you don't have nodejs and npm installed yet, I recommend you to install it us
 ##Internationalization (i18n)
 * [[How to contribute to translations|Internationalization]]
 * Translation Guidelines
+  * [[English]]
   * [[German]] 
   * [[French]]
 
