@@ -1,6 +1,6 @@
 English is the source language of the project and thus has a different treatment than other languages: it isn't possible to work from Transifex as for other languages, every changes to English have to be done right from the code in the [server](https://github.com/inventaire/inventaire/tree/i18n) and [client](http://github.com/inventaire/inventaire-client/tree/i18n) repo **i18n branches**.
 
-So here is **how you, native English speakers with or without technical skills, can contribute**:
+So here is **how you, native English speakers with or without technical skills but with a Github account, can contribute**:
 
 * First, have in mind that everything here was first written by a non-English native speaker, doing his best, but very much looking for your expertise :)
 
