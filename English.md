@@ -14,3 +14,4 @@ So here is **how you, native English speakers with or without technical skills b
 
 * Do all the changes you need to do: no worries, you can't break anything! Once you're done, your change proposition will be validated and merged into the file once the side-effects on other languages have been taking care of.
 
+Thank you for your help!!
