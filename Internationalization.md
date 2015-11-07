@@ -38,8 +38,8 @@ It outputs 7 files per languages:
 - updated versions of `src/fullkey/archived/xx.json`, `src/shortkey/archived/xx.json`, and `src/wikidata/archived/xx.json`, gathering non-null keys that were removed. Those key may come back in the game if the key reappears in the reference file.
 
 ####currently active languages:
-- English (en - reference files): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/en.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/en.json), [[language guidelines|English]]
-- French (fr): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/fr.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/fr.json), [[language guidelines|French]]
-- German (de): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/de.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/de.json), [[language guidelines|German]]
+- English (en - reference files, [[language guidelines|English]]): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/en.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/en.json)
+- French (fr, [[language guidelines|French]]): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/fr.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/fr.json)
+- German (de, [[language guidelines|German]]): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/de.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/de.json)
 
 *start a new language by adding missing values in its [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys) or [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey) file*
