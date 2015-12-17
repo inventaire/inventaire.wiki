@@ -43,3 +43,6 @@ It outputs 7 files per languages:
 - German (de, [[language guidelines|German]]): [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys/de.json), [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey/de.json)
 
 *start a new language by adding missing values in its [fullkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkeys) or [shortkeys](https://github.com/inventaire/inventaire-client/blob/i18n/src/shortkey) file*
+
+####News
+A small paragraph of news is sent with activity summary emails. A new version of those paragraphs are expected to be added every two weeks or so, and removed progressively as they age and become irrelevant, to avoid unnecessary translation efforts. As a contributor on translations, this means that there will be at least a new paragraph to translate every two weeks: if you find the time to translate it, that's awesome, it means that people using this language will have their email in their desired language instead of the default English version.
