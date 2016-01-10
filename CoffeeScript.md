@@ -1,3 +1,15 @@
+## (why|what is) CoffeeScript?
+
+**tl;dr**: no more `})})));});`, meaningful indentation makes your code look beautiful! :heart:
+
+[CoffeeScript](http://coffeescript.org) is a language allowing to write clean, unfancy code that compiles to JavaScript before being run either by the server or the browser as normal JS. But as the developers of CoffeeScript put it: *it just JavaScript!*.
+
+So **if you already know JS, it should be super easy for you to learn it**: go to the [official website](http://coffeescript.org) to learn from the (quite short) doc, or read a (free) book such as [The Little Book on CoffeeScript](http://arcturo.github.io/library/coffeescript/). You can also [play with JS2Coffee to experiment with the differences](http://js2.coffee).
+
+If you don't know JavaScript, start by learning it: here is [a list of great resources to start learning JS](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
+
+## Code Guidelines
+
 Master rule: Prefer code readability over cleverness
 
 For the rest, we are largely following those guidelines & conventions:
