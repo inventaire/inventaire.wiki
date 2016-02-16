@@ -5,17 +5,34 @@ This is the default environment of this project
 
 ## on Void-Linux armv7 (BeagleBoneBlack)
 
+Before doing anything, you need to update `xbps` database and, do a full upgrade (void-linux use rolling-release method, so, its before for everyone).
+
 ``` sh
 # update xbps database
 xbps-install -S
+xbps-install -u
+```
 
+`inventaire` use `node.js` and some other tools.
+
+``` sh
 # install node.js
-xbps-install nodejs
+xbps-install nodejs bash
+```
 
+You should add a new system user for `inventaire`, for security and isolation.
+
+``` sh
 # adding inventaire user
 # note: please use 'usermod -s /usr/bin/nologin inventaire'
 # after inventaire.io configuration
 adduser -m -r -b /home/inventaire -d /home/inventaire inventaire
+```
+
+Now, you can install `inventaire` with last release via github.
+
+``` sh
+# log with inventaire user
 su - inventaire
 
 # clone inventaire repository
