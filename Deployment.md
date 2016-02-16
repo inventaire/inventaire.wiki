@@ -55,6 +55,8 @@ see [Deploying documentation request](https://github.com/inventaire/inventaire/i
 
 Since FreeBSD 10, `jail` command use `/etc/jail.conf` for all new jails. In this parts, I will show you how to create a thin jail for `inventaire`. 
 
+Before continue, you should read [`pkg`](https://www.freebsd.org/cgi/man.cgi?query=pkg&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html) and [`jail`](https://www.freebsd.org/cgi/man.cgi?query=jail&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html) manual pages.
+
 ### with iocage 
 
 ``` sh 
@@ -68,6 +70,8 @@ pkg install ezjail
 ```
 
 ## on OpenBSD 5.8 amd64
+
+Before continue, please read [`ports`](http://www.openbsd.org/cgi-bin/man.cgi/OpenBSD-current/man7/ports.7?query=ports&arch=amd64) and [`packages`](http://www.openbsd.org/cgi-bin/man.cgi/OpenBSD-current/man7/packages.7?query=packages&sec=7&arch=amd64) manual from OpenBSD man page.
 
 ``` sh
 pkg_add node
