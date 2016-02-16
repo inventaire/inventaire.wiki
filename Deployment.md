@@ -48,7 +48,7 @@ cd inventaire
 npm install
 ```
 
-## on FreeBSD 10-release - amd64
+## on FreeBSD 10-RELEASE amd64
 see [Deploying documentation request](https://github.com/inventaire/inventaire/issues/59)
 
 ### with jail 
@@ -67,8 +67,16 @@ pkg install iocage
 pkg install ezjail
 ```
 
-## on OpenBSD 5.8 - amd64
+## on OpenBSD 5.8 amd64
 
 ``` sh
 pkg_add node
+```
+
+## on NetBSD 7.0 amd64 
+
+Please read [`pkgsrc` guide](https://www.netbsd.org/docs/pkgsrc/) before continue.
+
+``` sh
+pkg_add nodejs
 ```
