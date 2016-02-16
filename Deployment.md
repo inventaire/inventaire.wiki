@@ -57,13 +57,19 @@ Since FreeBSD 10, `jail` command use `/etc/jail.conf` for all new jails. In this
 
 Before continue, you should read [`pkg`](https://www.freebsd.org/cgi/man.cgi?query=pkg&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html) and [`jail`](https://www.freebsd.org/cgi/man.cgi?query=jail&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html) manual pages.
 
+We use `pkg` on this documentation, but, you can also use `ports` and manually build `node.js` from source. We also use jail and [`zfs`](https://www.freebsd.org/cgi/man.cgi?query=zfs&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html), so, read the doc about these tools if you have some issue. :)
+
 ### with iocage 
+
+[`iocage`](https://iocage.readthedocs.org/en/latest/) is like docker for linux system. This command use jail as container and is normally compatible with manual installation.
 
 ``` sh 
 pkg install iocage
 ```
 
 ### with ezjail
+
+`ezjail` is the old simple way for deploying jail on FreeBSD.
 
 ``` sh 
 pkg install ezjail
