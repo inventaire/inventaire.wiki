@@ -3,7 +3,8 @@
 ## on Ubuntu 12.04 > 15.10
 This is the default environment of this project
 
-## on Void-Linux armv7 (BeagleBoneBlack)
+## on Void-Linux amd64 
+
 
 Before doing anything, you need to update `xbps` database and, do a full upgrade (void-linux use rolling-release method, so, its before for everyone).
 
