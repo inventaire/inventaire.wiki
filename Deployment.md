@@ -44,7 +44,10 @@ cd inventaire
 # finally install inventaire.io
 # if you have some issue with certificate, you can set registry
 # with: 
-#  npm config set registry http://registry.npmjs.org/
+#   npm config set registry http://registry.npmjs.org/
+# on some system I have encountered some issue with certs
+# you can also launch this command (not recommended):
+#   npm --ca=null --registry=http://registry.npmjs.org/ install
 npm install
 ```
 
@@ -90,3 +93,7 @@ Please read [`pkgsrc` guide](https://www.netbsd.org/docs/pkgsrc/) before continu
 ``` sh
 pkg_add nodejs
 ```
+
+# Inventaire.io Configuration
+
+## Configuring Backend
