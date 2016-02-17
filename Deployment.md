@@ -257,3 +257,23 @@ Please read [`pkgsrc` guide](https://www.netbsd.org/docs/pkgsrc/) before continu
 ``` sh
 pkg_add nodejs
 ```
+
+# References
+
+## Void-Linux
+
+ * https://wiki.voidlinux.eu/Main_Page
+
+## CouchDB
+
+ * http://docs.couchdb.org/en/stable/
+ * http://docs.couchdb.org/en/stable/intro/security.html
+
+## npm/node
+
+ * https://github.com/npm/npm/issues/1273
+ * https://github.com/webpack/webpack/issues/1435
+
+## coffee-script
+
+ * https://www.npmjs.com/package/coffee-script
