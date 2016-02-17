@@ -5,6 +5,15 @@ This is the default environment of this project
 
 ## on Void-Linux amd64 
 
+Installed on void-linux with `Linux 4.1.5_1 #1 SMP PREEMPT Tue Aug 11 06:23:05 UTC 2015 x86_64 GNU/Linux`:
+
+ * `bash-4.3.042_3`  The GNU Bourne Again Shell
+ * `couchdb-1.6.1_6` A document-oriented database
+ * `erlang-18.2.1_1` Concurrent functional programming language developed by Ericsson
+ * `gcc-c++-4.9.3_3` The GNU C Compiler - C++ support
+ * `git-all-2.7.1_1` GIT Tree History Storage Tool - meta-package for complete Git installation
+ * `nodejs-4.2.6_2`  Evented I/O for V8 javascript
+
 Before doing anything, you need to update `xbps` database and, do a full upgrade (void-linux use rolling-release method, so, its before for everyone).
 
 ``` sh
