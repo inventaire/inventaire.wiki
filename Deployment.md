@@ -99,6 +99,42 @@ Error: connect ECONNREFUSED 127.0.0.1:5984
   at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1063:14)
 ```
 
+### Configuring CouchDB on Void-Linux
+
+First step, we need `couchdb`.
+
+``` sh
+xbps-install couchdb
+```
+
+CouchDB service need to be activated on runit.
+
+``` sh
+cd /etc/runit/default
+ln -s /etc/sv/couchdb .
+```
+
+You can start couchdb now...
+
+``` sh
+sv start couchdb
+```
+
+... and check if it run well.
+
+``` sh
+# check runit service
+sv status couchdb
+
+# check PID presence
+ps aux | grep couchdb
+
+# check if couchdb is bind on port 5984
+netstat -nlpt|grep "127.0.0.1:5984"
+```
+
+If this application run on your laptop, you can access to the couchdb page management at http://127.0.0.1:5984/_utils/. If its on a remote server, you can use ssh forwarding instead of configuring on external or public IP address: `ssh -l youruser -L 5984:127.0.0.1:5984 yourremoteserver`. You should read [couchdb guide](http://guide.couchdb.org/) if its the first time you use couchdb.
+
 ## on FreeBSD 10-RELEASE amd64
 see [Deploying documentation request](https://github.com/inventaire/inventaire/issues/59)
 
@@ -141,7 +177,3 @@ Please read [`pkgsrc` guide](https://www.netbsd.org/docs/pkgsrc/) before continu
 ``` sh
 pkg_add nodejs
 ```
-
-# Inventaire.io Configuration
-
-## Configuring Backend
