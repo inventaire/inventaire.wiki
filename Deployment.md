@@ -5,7 +5,6 @@ This is the default environment of this project
 
 ## on Void-Linux amd64 
 
-
 Before doing anything, you need to update `xbps` database and, do a full upgrade (void-linux use rolling-release method, so, its before for everyone).
 
 ``` sh
@@ -17,8 +16,8 @@ xbps-install -u
 `inventaire` use `node.js` and some other tools.
 
 ``` sh
-# install node.js
-xbps-install nodejs bash
+# installing tools
+xbps-install nodejs bash gcc-c++ git-all
 ```
 
 You should add a new system user for `inventaire`, for security and isolation.
@@ -50,6 +49,7 @@ cd inventaire
 # you can also launch this command (not recommended):
 #   npm --ca=null --registry=http://registry.npmjs.org/ install
 npm install
+npm run install-client
 ```
 
 ## on FreeBSD 10-RELEASE amd64
