@@ -146,14 +146,12 @@ chown couchdb:root local.ini
 
 # normally, last section configuration is for admin
 # users.
-```
 PASSWORD=$(openssl rand -base64 32)
 echo "secureadmin password is: ${PASSWORD}"
 
 echo "admin = yourpassword" >> local.ini
 echo "anotheradmin = youranotherpassword" >> local.ini
 echo "secureadmin = ${PASSWORD}" >> local.ini
-
 
 # now restart couchdb service
 sv restart couchdb
@@ -166,11 +164,56 @@ cat local.ini | grep -e '^admin =' -e '^anotheradmin =' -e '^secureadmin ='
 chown root:root local.ini
 ```
 
-ok, good, we have some admins on our couchdb instance... Now, we need a dedicated user for inventaire database.
+ok, good, we have some admins on our couchdb instance... Now, we need a dedicated user for inventaire database. Before continue, we need `curl`, not installed by default on void-linux.
 
 ``` sh
+# install curl
+xbps-install curl
+
+MYADMIN="admin"
+MYPASSWORD="yourpassword"
+MYHOST="localhost"
+MYPORT="5984"
+HOST="http://${MYAMDIN}:${MYHOST}@${MYHOST}:${MYPORT}"
+
+INV_USER="inventaire"
+INV_PASS="inventairepassword"
+
+# adding user inventaire
+curl -X PUT ${HOST}/_users/org.couchdb.user:inventaire \
+     -H "Accept: application/json" \
+     -H "Content-Type: application/json" \
+     -d '{"name": "'${INV_USER}'", "password": "'${INV_PASS}'", "roles": [], "type": "user"}'
+
+# we need to check if user was successfully created on our instance
+curl -X POST ${HOST}/_session -d "name=${INV_USER}&password=${INV_PASS}"
+
+# now... inventaire user need to have ONLY ACCESS to inventaire database
+# so 1. create database
+#    2. create access
+curl -X POST ${HOST}/inventaire
+curl -X PUT ${HOST}/inventaire/_security \
+     -H "Content-Type: application/json" \
+     -d '{"admins": { "names": [], "roles": [] }, "members": { "names": ["inventaire"], "roles": [] } }'
+```
+
+You are now ready to configure inventaire!
+
+``` sh
+# add your username and password into default.coffee 
+# configuration file in section db:
+cd /home/inventaire/inventaire/default.coffee
+vi default.conf
+```
+
+You can start inventaire.io now! :D
 
 ```
+cd /home/inventaire/inventaire
+nohup npm start &
+```
+
+After doing that, you have access to your inventaire.io service on http://localhost:3006. 
 
 ## on FreeBSD 10-RELEASE amd64
 see [Deploying documentation request](https://github.com/inventaire/inventaire/issues/59)
