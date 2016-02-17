@@ -135,6 +135,43 @@ netstat -nlpt|grep "127.0.0.1:5984"
 
 If this application run on your laptop, you can access to the couchdb page management at http://127.0.0.1:5984/_utils/. If its on a remote server, you can use ssh forwarding instead of configuring on external or public IP address: `ssh -l youruser -L 5984:127.0.0.1:5984 yourremoteserver`. You should read [couchdb guide](http://guide.couchdb.org/) if its the first time you use couchdb.
 
+inventaire need a couchdb user (for security). Before creating a new user, we need a new administrator account. By default, couchdb is in "admin party" mode, so, all user can do everything on your server, not good right?
+
+``` sh
+# changing local.ini configuration attribute
+# couchdb need write access to this file for updating
+# admin account password
+cd /etc/couchdb
+chown couchdb:root local.ini
+
+# normally, last section configuration is for admin
+# users.
+```
+PASSWORD=$(openssl rand -base64 32)
+echo "secureadmin password is: ${PASSWORD}"
+
+echo "admin = yourpassword" >> local.ini
+echo "anotheradmin = youranotherpassword" >> local.ini
+echo "secureadmin = ${PASSWORD}" >> local.ini
+
+
+# now restart couchdb service
+sv restart couchdb
+
+# and check if password was updated to hash
+# e.g. test = -pbkdf2-1922744cc9a16c263922e3891f86ad3c2adb4531,49c24b5e838ee0d222293f3570b44849,10
+cat local.ini | grep -e '^admin =' -e '^anotheradmin =' -e '^secureadmin ='
+
+# if its okay, change access right 
+chown root:root local.ini
+```
+
+ok, good, we have some admins on our couchdb instance... Now, we need a dedicated user for inventaire database.
+
+``` sh
+
+```
+
 ## on FreeBSD 10-RELEASE amd64
 see [Deploying documentation request](https://github.com/inventaire/inventaire/issues/59)
 
