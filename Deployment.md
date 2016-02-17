@@ -52,6 +52,53 @@ npm install
 npm run install-client
 ```
 
+Now, you can start inventaire.io.
+
+```
+npm start
+```
+
+You'll have this output (with error, because database is not currently set):
+
+```
+> inventaire@2.1.0 start /home/inventaire/inventaire
+> coffee server.coffee
+
+env: default
+port: 3006
+host: localhost
+geo openned
+geo openned
+meta openned
+cache openned
+****** prerender access restriction disabled ******
+{ ip: null, quota: 500 }
+-----
+analytics openned
+[2016-02-17 08:17:19:804] info - americano | Routes loaded.
+mailer disabled
+activity summary disabled
+[2016-02-17 08:17:19:834] info - americano | Configuration for development loaded.
+inventaire server is listening on port 3006...
+logs archived
+****** users last seq ******
+0
+-----
+users not found: creating
+startup: 4451ms
+items not found: creating
+transactions not found: creating
+comments not found: creating
+entities not found: creating
+analytics not found: creating
+notifications not found: creating
+****** users follow err ******
+Error: connect ECONNREFUSED 127.0.0.1:5984
+  at Object.exports._errnoException (util.js:870:11)
+  at exports._exceptionWithHostPort (util.js:893:20)
+  at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1063:14)
+```
+
 ## on FreeBSD 10-RELEASE amd64
 see [Deploying documentation request](https://github.com/inventaire/inventaire/issues/59)
 
