@@ -1,9 +1,9 @@
-data on books currently comes from 4 sources:
+Data on books currently comes from 4 sources:
 
-* ![wd](https://www.wikidata.org/static/images/project-logos/wikidatawiki.png)<br> [Wikidata](http://wikidata.org) (licensed [CC0](https://www.wikidata.org/wiki/Wikidata:Database_download/en#License)): provides tones of data on _works_ matching Wikidata notoriety standards, and some data on a few _editions_ (see the [distinction between a work and an edition](https://www.wikidata.org/wiki/Wikidata:WikiProject_Books#Bibliographic_properties)).<br>
+* ![wd](https://www.wikidata.org/static/images/project-logos/wikidatawiki.png)<br> [Wikidata](http://wikidata.org) (licensed [CC0](https://www.wikidata.org/wiki/Wikidata:Database_download/en#License)): provides tonnes of data on _works_ matching Wikidata [notability standards](https://www.wikidata.org/wiki/Wikidata:Notability), and some data on a few _editions_ (see the [distinction between a work and an edition](https://www.wikidata.org/wiki/Wikidata:WikiProject_Books#Bibliographic_properties)).<br>
 Ex: [/entity/wd:Q53592](https://inventaire.io/entity/wd:Q53592)
 
-* ![gb](https://inventaire.io/img/200x200/466189404?href=http%3A%2F%2Fwww.hannaharendtcenter.org%2Fwp-content%2Fuploads%2F2014%2F07%2F1.png)<br>[Google Books](https://www.googleapis.com/books/v1/volumes/) (unclear proprietary license): provides data on _editions_ without notoriety restriction.<br>
+* ![gb](https://inventaire.io/img/200x200/466189404?href=http%3A%2F%2Fwww.hannaharendtcenter.org%2Fwp-content%2Fuploads%2F2014%2F07%2F1.png)<br>[Google Books](https://www.googleapis.com/books/v1/volumes/) (unclear proprietary license): provides data on _editions_ without notability restriction.<br>
 Ex: [/entity/isbn:9782021119855](https://inventaire.io/entity/isbn:9782021119855)
 
 Both are [queried by text or ISBN](https://github.com/inventaire/inventaire/blob/master/server/controllers/entities/search_entity.coffee), but while Wikidata returns whatever data it founds with the text provided, Google Books requires a geographic setting, restricting/weighting results accordingly.
