@@ -10,19 +10,26 @@ If you don't know JavaScript, start by learning it: here is [a list of great res
 
 ## Code Guidelines
 
+### Syntax
 Master rule: Prefer code readability over cleverness
 
 For the rest, we are largely following those guidelines & conventions:
 * [Write Good Coffeescript](http://blog.cozycloud.cc/technic/2014/10/17/writing-good-coffeescript/)
 * [CoffeeScript Style Guide](https://github.com/polarmobile/coffeescript-style-guide)
 
+### Inheritence
+[Prefer composition over classes inheritance](https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3)
+
+### Notable Influences
+* [Douglas Crockford](https://www.youtube.com/watch?v=JxAXlJEmNMg&list=PL7664379246A246CB)
+
 ## Project specificities
 
 ### Promises
 Uses promises flow as a clean summary of the functions called, using partials functions.
 
-```javascript
-user_.getUserId(req)
+```coffee
+user_.getUserId req
 .then items_.verifyOwnership.bind(null, id)
 .then items_.delete.bind(null, id, rev)
 .then res.json.bind(res)
