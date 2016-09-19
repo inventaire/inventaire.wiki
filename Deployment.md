@@ -1,7 +1,7 @@
 # Deploying inventaire.io
 
-## on Ubuntu 12.04 > 15.10
-This is the default environment of this project
+## on Ubuntu 16.04
+This is the default environment of this project: see [inventaire/inventaire-deploy](https://github.com/inventaire/inventaire-deploy)
 
 ## on Void-Linux amd64 
 
