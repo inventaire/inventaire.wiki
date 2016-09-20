@@ -1,5 +1,6 @@
-#Welcome to the inventaire wiki!
-![inventaire](http://cdn.filter.to/560x560g/img.inventaire.io/inventaire-sarah-buckley-6117998074-CC-BY-banner.jpg)
+#Welcome to the inventaire technical wiki!
+![inventaire](https://inventaire.io/img/560x560/a703e4c65a44dab0e9086722ac2967c3cdf03024.jpg)
+For design & community discussions, prefer the [roadmap trello board](https://trello.com/b/0lKcsZDj/inventaire-roadmap)
 
 ##Code of conduct
 * be a nice human being
