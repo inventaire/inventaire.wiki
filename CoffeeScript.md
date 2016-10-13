@@ -17,6 +17,8 @@ For the rest, we are largely following those guidelines & conventions:
 * [Write Good Coffeescript](http://blog.cozycloud.cc/technic/2014/10/17/writing-good-coffeescript/)
 * [CoffeeScript Style Guide](https://github.com/polarmobile/coffeescript-style-guide)
 
+[*Update*]: the projects conventions actually sensibly diverged from the two reference above. Ideally, those should comprehensively listed here, but it the meantime, simply take inspiration from the existing code convention and open an issue if you see inconsistencies.
+
 ### Inheritence
 [Prefer composition over classes inheritance](https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3)
 
