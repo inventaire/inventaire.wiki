@@ -47,3 +47,6 @@ It makes promises flows a more explicit summary by highlighting the function use
 Functions returning functions should have their name capitalized. 
 
 Exemple: `error_.Handler`, a functions typically used in controllers promises flow: `.catch error_.Handler(res)`
+
+### Discussion
+- [From CoffeeScript to ES6?](https://github.com/inventaire/inventaire/issues/72)
