@@ -17,12 +17,14 @@ A set of issues are flaged as doable by new contributors to help you ramp up in 
 * [server issues doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors)
 * [client issues doable by new contributors](https://github.com/inventaire/inventaire-client/labels/doable%20by%20new%20contributors)
 
-## Regular contributors
+## Regular Contributors
 If you are interested in regular contributions on inventaire code, you can take a look at [[Code Contributor Guidelines]]
 
 ## Understand the [stack](https://inventaire.github.io/stack/)
-If you're not familiar with javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md). 
+If you're not familiar with javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
+ 
 If you're not familiar with [Coffeescript](http://coffeescript.org/)... well [_it's just javascript_](http://resium.com/coffeescript-introduction/)
+
 If you don't have nodejs and npm installed yet, you can install it using [nvm](https://github.com/creationix/nvm)
 
 See the readme for [installation instructions](https://github.com/inventaire/inventaire#installation).
