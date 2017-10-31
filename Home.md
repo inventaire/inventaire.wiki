@@ -20,7 +20,7 @@ A set of issues are flaged as doable by new contributors to help you ramp up in 
 ## Regular contributors
 If you are interested in regular contributions on inventaire code, you can take a look at [[Code Contributor Guidelines]]
 
-## You dont understand the [stack](https://inventaire.github.io/stack/)
+## Understand the [stack](https://inventaire.github.io/stack/)
 If you're not familiar with javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md). 
 If you're not familiar with [Coffeescript](http://coffeescript.org/)... well [_it's just javascript_](http://resium.com/coffeescript-introduction/)
 If you don't have nodejs and npm installed yet, you can install it using [nvm](https://github.com/creationix/nvm)
