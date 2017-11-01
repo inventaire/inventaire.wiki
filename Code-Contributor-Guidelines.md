@@ -28,8 +28,7 @@ This process may be loose sometimes ; it should be taken as a guidance, not auth
 ## Merge:
 
 - Prefer rebase before merge ([here](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html)'s why).
-- suggested flow : 
-  - `git pull` to avoid trouble
-  - `git rebase master` to put commits on top & to fix conflicts
-- merge within Github through the PR (not through command line)
-- Merge validated PR that have at least on approved review. Avoid merging you own branch.
+- Dont forget to pull before rebasing 
+- Merge within Github (not through command line)
+- Merge validated PR that have at least one approved review. 
+- Avoid merging you own branch.
