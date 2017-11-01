@@ -31,5 +31,5 @@ This process may be loose sometimes ; it should be taken as a guidance, not auth
 - suggested flow : 
   - `git pull` to avoid trouble
   - `git rebase master` to put commits on top & to fix conflicts
-  - `git merge --no-ff [branch]` (no-ff flag to keep graphic visualisation of merged branches)
+- merge within Github through the PR (not through command line)
 - Merge validated PR that have at least on approved review. Avoid merging you own branch.
