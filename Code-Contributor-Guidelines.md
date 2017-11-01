@@ -27,5 +27,9 @@ This process may be loose sometimes ; it should be taken as a guidance, not auth
 
 ## Merge:
 
-- Prefer `git rebase` over `git merge` ([here](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html)'s why). 
+- Prefer rebase before merge ([here](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html)'s why).
+- suggested flow : 
+  - `git pull` to avoid trouble
+  - `git rebase master` to put commits on top & to fix conflicts
+  - `git merge --no-ff [branch]` (no-ff flag to keep graphic visualisation of merged branches)
 - Merge validated PR that have at least on approved review. Avoid merging you own branch.
