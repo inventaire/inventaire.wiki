@@ -37,7 +37,9 @@ See the readme for [installation instructions](https://github.com/inventaire/inv
   * [[French]]
 
 ## High level documentation
-* [[Where does the data come from?|data]]
+see **[wiki.inventaire.io](https://wiki.inventaire.io)**
+especially:
+* [Everything about Data](https://wiki.inventaire.io/wiki/Data)
 
 ## [[API documentation|API]]
 
