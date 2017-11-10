@@ -1,7 +1,7 @@
 # Welcome to the inventaire technical wiki!
 ![inventaire](https://inventaire.io/img/560x560/a703e4c65a44dab0e9086722ac2967c3cdf03024.jpg)
 
-For design & community discussions, prefer the [roadmap trello board](https://trello.com/b/0lKcsZDj/inventaire-roadmap)
+For design & community discussions, prefer the [roadmap trello board](https://trello.com/b/0lKcsZDj/inventaire-roadmap). For high level documentation/tutorials, prefer [wiki.inventaire.io](https://wiki.inventaire.io)
 
 ## Code of conduct
 * be a nice human being
@@ -14,8 +14,8 @@ For design & community discussions, prefer the [roadmap trello board](https://tr
 
 ## New Contributors
 A set of issues are flaged as doable by new contributors to help you ramp up in the project!
-* [server issues doable by new contributors](https://github.com/inventaire/inventaire/labels/doable%20by%20new%20contributors)
-* [client issues doable by new contributors](https://github.com/inventaire/inventaire-client/labels/doable%20by%20new%20contributors)
+* [server issues *good first issues*](https://github.com/inventaire/inventaire/labels/good%20first%20issue)
+* [client issues *good first issues*](https://github.com/inventaire/inventaire-client/labels/good%20first%20issue)
 
 ## Regular Contributors
 If you are interested in regular contributions on inventaire code, you can take a look at [[Code Contributor Guidelines]]
@@ -46,5 +46,7 @@ especially:
 ## [[External Contributions wishlist|wishlist]]
 
 ## [[FAQ]]
+
+## [[Code Tips]]
 
 ## [[Readings]]
