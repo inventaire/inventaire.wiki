@@ -14,10 +14,10 @@ This process may be loose sometimes ; it should be taken as a guidance, not auth
 
 ### Branching:
 
-- Nobody commit on `master`. Open a branch to commit
+- Nobody commit on `master`. Open a branch to commit (exception can be made for small or cleaning commits)
 - `master` is always ready for  production
-- If a branch is related to an issue, branch name should start by issue number ie. `git branch 42-branch-that-answer-everything`. 
-- Commit **only** on you own branches
+- If a branch is related to an issue, branch name should start by issue number ie. `git branch 42-branch-that-answers-everything`. 
+- Commit **only** on your own branches
 - Comment or review other contributors branches/commits.
 
 ### Pull Request:
@@ -28,7 +28,6 @@ This process may be loose sometimes ; it should be taken as a guidance, not auth
 ## Merge:
 
 - Prefer rebase before merge ([here](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html)'s why).
-- Dont forget to pull before rebasing 
 - Merge within Github (not through command line)
 - Merge validated PR that have at least one approved review. 
-- Avoid merging you own branch.
+- Only merge your own branch if validated.
