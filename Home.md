@@ -10,9 +10,10 @@ For design & community discussions, prefer the [roadmap trello board](https://tr
 ## Code Conventions
 * [[CoffeeScript]] 
 * [[SCSS]] 
-* [[Handlebars]] 
+* [[Handlebars]]
 
 ## New Contributors
+Take a look at our [[Code Contributor Guidelines]]
 A set of issues are flaged as doable by new contributors to help you ramp up in the project!
 * [server issues *good first issues*](https://github.com/inventaire/inventaire/labels/good%20first%20issue)
 * [client issues *good first issues*](https://github.com/inventaire/inventaire-client/labels/good%20first%20issue)
