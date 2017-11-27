@@ -20,6 +20,11 @@ A set of issues are flaged as doable by new contributors to help you ramp up in 
 
 You can take a look at the [[Code Contributor Guidelines]], for regular contributions on inventaire code.
 
+## High level documentation
+see **[wiki.inventaire.io](https://wiki.inventaire.io)**
+especially:
+* [Everything about Data](https://wiki.inventaire.io/wiki/Data)
+
 ## Understand the [stack](https://inventaire.github.io/stack/)
 If you're not familiar with Javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
  
@@ -29,13 +34,7 @@ If you don't have nodejs and npm installed yet, you can install it using [nvm](h
 
 See the readme for [installation instructions](https://github.com/inventaire/inventaire#installation).
 
-## Translations/Internationalization
-* [[How to contribute to translations|Internationalization]]
-
-## High level documentation
-see **[wiki.inventaire.io](https://wiki.inventaire.io)**
-especially:
-* [Everything about Data](https://wiki.inventaire.io/wiki/Data)
+## [[Translations/Internationalization|Internationalization]]
 
 ## [[API documentation|API]]
 
