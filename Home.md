@@ -29,12 +29,8 @@ If you don't have nodejs and npm installed yet, you can install it using [nvm](h
 
 See the readme for [installation instructions](https://github.com/inventaire/inventaire#installation).
 
-## Internationalization (i18n)
+## Translations/Internationalization
 * [[How to contribute to translations|Internationalization]]
-* Translation Guidelines
-  * [[English]]
-  * [[German]] 
-  * [[French]]
 
 ## High level documentation
 see **[wiki.inventaire.io](https://wiki.inventaire.io)**
