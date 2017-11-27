@@ -2,7 +2,7 @@ English is the source language of the project and thus has a different treatment
 
 So here is **how you, native English speakers with or without technical skills but with a Github account, can contribute**:
 
-* First, have in mind that everything here was first written by a non-English native speaker, doing his best, but very much looking for your expertise :)
+* First, have in mind that everything was written by non-English native speakers, and they are very much looking for your expertise :)
 
 * Go through the following files to hunt for typo, inelegant wordings or anything that linguistically doesn't feel right:
   * [fullkey](https://github.com/inventaire/inventaire-client/blob/i18n/src/fullkey/en.json)
