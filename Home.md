@@ -12,18 +12,16 @@ For design & community discussions, prefer the [roadmap trello board](https://tr
 * [[SCSS]] 
 * [[Handlebars]]
 
-## New Contributors
-Take a look at our [[Code Contributor Guidelines]].
+## Contributors
 
 A set of issues are flaged as doable by new contributors to help you ramp up in the project!
 * [server issues *good first issues*](https://github.com/inventaire/inventaire/labels/good%20first%20issue)
 * [client issues *good first issues*](https://github.com/inventaire/inventaire-client/labels/good%20first%20issue)
 
-## Regular Contributors
-If you are interested in regular contributions on inventaire code, you can take a look at [[Code Contributor Guidelines]]
+You can take a look at the [[Code Contributor Guidelines]], for regular contributions on inventaire code.
 
 ## Understand the [stack](https://inventaire.github.io/stack/)
-If you're not familiar with javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
+If you're not familiar with Javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
  
 If you're not familiar with [Coffeescript](http://coffeescript.org/)... well [_it's just javascript_](http://resium.com/coffeescript-introduction/)
 
