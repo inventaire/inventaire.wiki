@@ -34,6 +34,8 @@ If you don't have nodejs and npm installed yet, you can install it using [nvm](h
 
 See the readme for [installation instructions](https://github.com/inventaire/inventaire#installation).
 
+See also [[Technical Learning Resources]]
+
 ## [[Translations/Internationalization|Internationalization]]
 
 ## [[API documentation|API]]
