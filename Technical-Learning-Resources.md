@@ -5,10 +5,14 @@
 - **[List]** [Learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
 
 ## CouchDB
+- **[Doc]** [CouchDB docs](http://docs.couchdb.org/en/1.6.1/)
+- **[Book]** [CouchDB: The Definitive Guide](http://guide.couchdb.org/draft/index.html)
+- **[Wiki]** [CouchDB wiki](https://wiki.apache.org/couchdb)
 - **[Video]** [Getting Familiar with CouchDB and Futon](https://www.youtube.com/watch?v=JVWeb-xPRPs)
 - **[Video]** [10 Common Misconceptions about CouchDB](https://www.youtube.com/watch?v=BKQ9kXKoHS8)
 
 ## ElasticSearch
+- **[Book]** [Elasticsearch: The Definitive Guide](https://www.elastic.co/guide/en/elasticsearch/guide/current/index.html)
 - **[Video]** [Getting Down and Dirty with ElasticSearch](https://www.youtube.com/watch?v=7FLXjgB0PQI)
 
 ## Long term learning process
