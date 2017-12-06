@@ -1,15 +1,15 @@
-## Learning process
-
-## CouchDB
+## Git
+* [**List**] [Learn git](https://github.com/nodeschool/lyon/blob/master/learngit.md).
 
 ## Javascript
+* [**List**] [Learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
 
-If you're not familiar with Javascript, you could take a look at those [great resources to learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
- 
-If you're not familiar with [Coffeescript](http://coffeescript.org/)... well [_it's just javascript_](http://resium.com/coffeescript-introduction/)
+## CouchDB
+- **[Video]** [Getting Familiar with CouchDB and Futon](https://www.youtube.com/watch?v=JVWeb-xPRPs)
+- **[Video]** [10 Common Misconceptions about CouchDB](https://www.youtube.com/watch?v=BKQ9kXKoHS8)
 
-If you don't have nodejs and npm installed yet, you can install it using [nvm](https://github.com/creationix/nvm)
+## ElasticSearch
+- **[Video]** [Getting Down and Dirty with ElasticSearch](https://www.youtube.com/watch?v=7FLXjgB0PQI)
 
-See the readme for [installation instructions](https://github.com/inventaire/inventaire#installation).
-
-See also [[Technical Learning Resources]]
+## Long term learning process
+- **[Video]** [Forget Velocity, Let's Talk Acceleration](https://www.youtube.com/watch?v=Lbcyyu8XB_Y)
