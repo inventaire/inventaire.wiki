@@ -1,8 +1,8 @@
 ## Git
-* [**List**] [Learn git](https://github.com/nodeschool/lyon/blob/master/learngit.md).
+- **[List]** [Learn git](https://github.com/nodeschool/lyon/blob/master/learngit.md).
 
 ## Javascript
-* [**List**] [Learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
+- **[List]** [Learn javascript](https://github.com/nodeschool/lyon/blob/master/learnjavascript.md).
 
 ## CouchDB
 - **[Video]** [Getting Familiar with CouchDB and Futon](https://www.youtube.com/watch?v=JVWeb-xPRPs)
