@@ -44,6 +44,6 @@ See also [[Technical Learning Resources]]
 
 ## [[FAQ]]
 
-## [[Code Tips]]
+## [[Developement]]
 
 ## [[Readings]]
