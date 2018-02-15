@@ -44,6 +44,6 @@ See also [[Technical Learning Resources]]
 
 ## [[FAQ]]
 
-## [[Developement]]
+## [[Development]]
 
 ## [[Readings]]
