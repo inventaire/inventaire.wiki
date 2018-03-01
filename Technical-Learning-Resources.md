@@ -12,6 +12,7 @@
 - **[Video]** [10 Common Misconceptions about CouchDB](https://www.youtube.com/watch?v=BKQ9kXKoHS8)
 
 ## ElasticSearch
+- **[Doc]** [[Elastic for Inventaire|Elastic]]
 - **[Book]** [Elasticsearch: The Definitive Guide](https://www.elastic.co/guide/en/elasticsearch/guide/current/index.html)
 - **[Video]** [Getting Down and Dirty with ElasticSearch](https://www.youtube.com/watch?v=7FLXjgB0PQI)
 
