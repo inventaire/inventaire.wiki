@@ -1,5 +1,48 @@
 # Elastic Delices
 
+## Logs
+Log directory is located at `/var/log/elasticsearch`
+It contains logfiles, ie. : `elasticsearch.log`
+archived per day, by the logging config file `/etc/elasticsearch/logging.yml`
+
+To record an index logs, use the slow log feature (slow to record only long lasting query) define settings
+
+to record search queries : 
+
+```
+curl -XPUT 'localhost:9200/$INDEX/_settings' -H 'Content-Type: application/json' -d '{
+ "index.search.slowlog.threshold.query.warn": "0ms",
+ "index.search.slowlog.threshold.query.info": "0ms",
+ "index.search.slowlog.threshold.query.debug": "0ms",
+ "index.search.slowlog.threshold.query.trace": "0ms",
+
+ "index.search.slowlog.threshold.fetch.warn": "0ms",
+ "index.search.slowlog.threshold.fetch.info": "0ms",
+ "index.search.slowlog.threshold.fetch.debug": "0ms",
+ "index.search.slowlog.threshold.fetch.trace": "0ms"
+ }'
+```
+replace `$INDEX` by elastic indices (`/_cat/indices`) 
+
+to record indexing : 
+
+```
+curl -XPUT 'localhost:9200/entities-tests/_settings' -H 'Content-Type: application/json' -d '{
+"index.indexing.slowlog.threshold.index.warn": "0ms",
+"index.indexing.slowlog.threshold.index.info": "0ms",
+"index.indexing.slowlog.threshold.index.debug": "0ms",
+"index.indexing.slowlog.threshold.index.trace": "0ms",
+"index.indexing.slowlog.level": "trace",
+"index.indexing.slowlog.source": "1000"
+}'
+```
+
+restart elastic `sudo service elasticsearch restart`
+
+you now have 2 beautiful files called `elasticsearch_index_indexing_slowlog.log` and `elasticsearch_index_search_slowlog.log`
+
+source: [Index Slow Log](https://www.elastic.co/guide/en/elasticsearch/reference/1.4/index-modules-slowlog.html) 
+
 ## Analyzers beauty
 
 Every Analyzers have 3 ordered steps :
@@ -185,7 +228,7 @@ Note that `fox` and `quick` occupy the same position in this step. Switching wor
 
 ## Example of inventaire entities for elasticsearch index
 
-Within inventaire, elastic search performs searches on [entities documents](https://inventaire.io/entity/wd:Q862816). An entity can be a work, an author, a serie of work. The Json object of an entity looks like :
+Within inventaire, elastic search performs searches on [entities documents](https://inventaire.io/entity/wd:Q862816). An entity can be a work, an author or a serie of works. The Json object of an entity looks like :
 
 (in pseudo json code)
 
