@@ -10,7 +10,7 @@ from [couchdb.org](http://couchdb.org)
 ### Cheatsheet
 `QueryViewRequest` methods :
 
-```
+```js
 request.Configure(q => q
     .Stale(bool value)
     .IncludeDocs(bool value)
