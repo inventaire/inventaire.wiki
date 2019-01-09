@@ -1,8 +1,6 @@
-#### Attempt to describe Inventaire data model
+#### Attempt to describe Inventaire data model for hypothetical collaborators.
 
-This document aim to ease collaboration with friends willing to enrich Inventaire CC0 data.
-
-[Inventaire](http://inventaire.io) display information about [work, edition and author](https://inventaire.github.io/entities-map/) called entities ([example of an entity](https://inventaire.io/api/entities?action=by-uris&uris=inv:7551c133d718b110e7ceb94b2cde0086)). Entities are interoperable data that are primarly stored on [Wikidata](http://wikidata.org/) and Inventaire ([check Inventaire data dumps](http://dumps.inventaire.io/)) and stored as triples according to the [Semantic Web specification](https://www.w3.org/2001/sw/).
+This document aim to ease collaboration with friends willing to enrich Inventaire CC0 data. A general description of Inventaire data is available [here](https://wiki.inventaire.io/wiki/Data?lang=en).
 
 The [Inventaire client interface](https://github.com/inventaire/inventaire-client/) can read and interprete triples from Wikidata and Inventaire stores. In order to not be able to read every triples of Wikidata, Inventaire client reads only a limited set of **[whitelist properties](https://github.com/inventaire/inventaire/blob/master/server/lib/wikidata/whitelisted_properties.coffee)** that mimic [Wikidata](https://www.wikidata.org/wiki/Wikidata:List_of_properties) properties.
 
