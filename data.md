@@ -1,1 +1,0 @@
-Moved to https://wiki.inventaire.io/wiki/Books-data
