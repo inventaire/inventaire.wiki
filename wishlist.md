@@ -3,10 +3,6 @@ Out of [contributions to Inventaire](https://github.com/inventaire/inventaire/wi
 ### Wikidata
 * [Wikidata Game](http://tools.wmflabs.org/wikidata-game/): help find the missing data for [books without author](http://tools.wmflabs.org/wikidata-game/#mode=no_author)
 
-### Node-Zoom
-a lib to use the [z39.50](https://en.wikipedia.org/wiki/Z39.50) protocol in node, that could help Inventaire access libraries data
-* I can't make it work so [I opened an issue](https://github.com/poying/node-zoom/issues/8)
-
 ### Import tools
 there is a need for tools to [import books collections from other tools](https://github.com/inventaire/inventaire/issues/43), is there any pre-existing work on converting from one schema to the other?
 If not, tools to import collections to Inventaire could be started out of the Inventaire projects using the [[API]](?)
