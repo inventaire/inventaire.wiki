@@ -10,9 +10,9 @@ See [Node.js debugger documentation](https://nodejs.org/api/debugger.html) for m
 ### Display couchdb logs
 
 One easy way : open a terminal and type `tail -f /var/log/couchdb/couch.log`
-  
-Another simple way is to add a configuration key in developement mode, it will pass a flag to [bluecot](https://github.com/maxlath/blue-cot/blob/e9a73ea/lib/cot.js#L52-L56) and allow couch logs to be displayed in server logs like this `[bluecot debug] GET http://localhost:5984/blablabla` 
-  
+
+Another simple way is to add a configuration key in developement mode, it will pass a flag to [bluecot](https://github.com/maxlath/blue-cot/blob/e9a73ea/lib/cot.js#L52-L56) and allow couch logs to be displayed in server logs like this `[bluecot debug] GET http://localhost:5984/blablabla`
+
   * find or create the configuration file `inventaire/config/local.coffee`
   * in `db:` object add `debug: true` like this:
 

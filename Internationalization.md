@@ -6,7 +6,7 @@ English is the source language of the project and thus has a different treatment
 
 ### French
 
-Voici les règles utilisées pour la traduction en français. 
+Voici les règles utilisées pour la traduction en français.
 
 * Non-personnification (pas de `mon inventaire`) et vouvoiement : `you` => `vous` / `your` => `votre` (exemple: `your inventory` => `votre inventaire`)
 * Genre optionnel : `friend` => `ami·e`
@@ -20,4 +20,3 @@ Dies sind die Regeln, die genutzt werden, um die Deutsche Übersetzung voran zu 
 * `book card` => `Bücherdatenblatt` (sollte angepasst werden, da die Übersetzung nicht sehr verständlich ist)
 * Nomen, die auf Personen bezogen sind (`friend`, `owner` etc.) werden mit einem `/` genutzt (`Freund/in`, `Besitzer/in` etc.)
 * ebenso geschlechtanzeigende Artikel `the owner` => `der/die Besitzer/in`
-

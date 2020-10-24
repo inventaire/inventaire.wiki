@@ -3,7 +3,7 @@
 ## on Ubuntu 16.04
 This is the default environment of this project: see [inventaire/inventaire-deploy](https://github.com/inventaire/inventaire-deploy)
 
-## on Void-Linux amd64 
+## on Void-Linux amd64
 
 Installed on void-linux with `Linux 4.1.5_1 #1 SMP PREEMPT Tue Aug 11 06:23:05 UTC 2015 x86_64 GNU/Linux`:
 
@@ -52,7 +52,7 @@ cd inventaire
 
 # finally install inventaire.io
 # if you have some issue with certificate, you can set registry
-# with: 
+# with:
 #   npm config set registry http://registry.npmjs.org/
 # on some system I have encountered some issue with certs
 # you can also launch this command (not recommended):
@@ -169,7 +169,7 @@ sv restart couchdb
 # e.g. test = -pbkdf2-1922744cc9a16c263922e3891f86ad3c2adb4531,49c24b5e838ee0d222293f3570b44849,10
 cat local.ini | grep -e '^admin =' -e '^anotheradmin =' -e '^secureadmin ='
 
-# if its okay, change access right 
+# if its okay, change access right
 chown root:root local.ini
 ```
 
@@ -209,7 +209,7 @@ curl -X PUT ${HOST}/inventaire/_security \
 You are now ready to configure inventaire!
 
 ``` sh
-# add your username and password into default.coffee 
+# add your username and password into default.coffee
 # configuration file in section db:
 cd /home/inventaire/inventaire/default.coffee
 vi default.conf
@@ -222,24 +222,24 @@ cd /home/inventaire/inventaire
 nohup npm start &
 ```
 
-After doing that, you have access to your inventaire.io service on http://localhost:3006. 
+After doing that, you have access to your inventaire.io service on http://localhost:3006.
 
 ## on FreeBSD 10-RELEASE amd64
 see [Deploying documentation request](https://github.com/inventaire/inventaire/issues/59)
 
-### with jail 
+### with jail
 
-Since FreeBSD 10, `jail` command use `/etc/jail.conf` for all new jails. In this parts, I will show you how to create a thin jail for `inventaire`. 
+Since FreeBSD 10, `jail` command use `/etc/jail.conf` for all new jails. In this parts, I will show you how to create a thin jail for `inventaire`.
 
 Before continue, you should read [`pkg`](https://www.freebsd.org/cgi/man.cgi?query=pkg&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html) and [`jail`](https://www.freebsd.org/cgi/man.cgi?query=jail&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html) manual pages.
 
 We use `pkg` on this documentation, but, you can also use `ports` and manually build `node.js` from source. We also use jail and [`zfs`](https://www.freebsd.org/cgi/man.cgi?query=zfs&apropos=0&sektion=0&manpath=FreeBSD+10.0-RELEASE&arch=default&format=html), so, read the doc about these tools if you have some issue. :)
 
-### with iocage 
+### with iocage
 
 [`iocage`](https://iocage.readthedocs.org/en/latest/) is like docker for linux system. This command use jail as container and is normally compatible with manual installation.
 
-``` sh 
+``` sh
 pkg install iocage
 ```
 
@@ -247,7 +247,7 @@ pkg install iocage
 
 `ezjail` is the old simple way for deploying jail on FreeBSD.
 
-``` sh 
+``` sh
 pkg install ezjail
 ```
 
@@ -259,7 +259,7 @@ Before continue, please read [`ports`](http://www.openbsd.org/cgi-bin/man.cgi/Op
 pkg_add node
 ```
 
-## on NetBSD 7.0 amd64 
+## on NetBSD 7.0 amd64
 
 Please read [`pkgsrc` guide](https://www.netbsd.org/docs/pkgsrc/) before continue.
 
