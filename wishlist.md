@@ -5,7 +5,7 @@ Out of [contributions to Inventaire](https://github.com/inventaire/inventaire/wi
 
 ### Import tools
 there is a need for tools to [import books collections from other tools](https://github.com/inventaire/inventaire/issues/43), is there any pre-existing work on converting from one schema to the other?
-If not, tools to import collections to Inventaire could be started out of the Inventaire projects using the [[API]](?)
+If not, tools to import collections to Inventaire could be started out of the Inventaire projects using the [[API]]
 
 ### Personal Cloud apps
 * see the [discussion on Cozy forum](https://forum.cozy.io/t/idee-nouvelle-appli-partage-doeuvres-materielles/1284)
