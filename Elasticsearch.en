@@ -1,0 +1,378 @@
+= Elastic Delices =
+
+== Logs ==
+
+Log directory is located at <code>/var/log/elasticsearch</code>
+
+It contains logfiles, ie. : <code>elasticsearch.log</code>
+
+archived per day, by the logging config file <code>/etc/elasticsearch/logging.yml</code>
+
+To record an index logs, use the slow log feature (slow to record only long lasting query) define settings
+
+to record search queries :
+
+<pre>
+curl -XPUT 'localhost:9200/$INDEX/_settings' -H 'Content-Type: application/json' -d '{
+
+ &quot;index.search.slowlog.threshold.query.warn&quot;: &quot;0ms&quot;,
+
+ &quot;index.search.slowlog.threshold.query.info&quot;: &quot;0ms&quot;,
+
+ &quot;index.search.slowlog.threshold.query.debug&quot;: &quot;0ms&quot;,
+
+ &quot;index.search.slowlog.threshold.query.trace&quot;: &quot;0ms&quot;,
+
+
+
+ &quot;index.search.slowlog.threshold.fetch.warn&quot;: &quot;0ms&quot;,
+
+ &quot;index.search.slowlog.threshold.fetch.info&quot;: &quot;0ms&quot;,
+
+ &quot;index.search.slowlog.threshold.fetch.debug&quot;: &quot;0ms&quot;,
+
+ &quot;index.search.slowlog.threshold.fetch.trace&quot;: &quot;0ms&quot;
+
+ }'
+
+</pre>
+replace <code>$INDEX</code> by elastic indices (<code>/_cat/indices</code>)
+
+to record indexing :
+
+<pre>
+curl -XPUT 'localhost:9200/entities-tests/_settings' -H 'Content-Type: application/json' -d '{
+
+&quot;index.indexing.slowlog.threshold.index.warn&quot;: &quot;0ms&quot;,
+
+&quot;index.indexing.slowlog.threshold.index.info&quot;: &quot;0ms&quot;,
+
+&quot;index.indexing.slowlog.threshold.index.debug&quot;: &quot;0ms&quot;,
+
+&quot;index.indexing.slowlog.threshold.index.trace&quot;: &quot;0ms&quot;,
+
+&quot;index.indexing.slowlog.level&quot;: &quot;trace&quot;,
+
+&quot;index.indexing.slowlog.source&quot;: &quot;1000&quot;
+
+}'
+
+</pre>
+restart elastic <code>sudo service elasticsearch restart</code>
+
+you now have 2 beautiful files called <code>elasticsearch_index_indexing_slowlog.log</code> and <code>elasticsearch_index_search_slowlog.log</code>
+
+source: [https://www.elastic.co/guide/en/elasticsearch/reference/1.4/index-modules-slowlog.html Index Slow Log]
+
+== Analyzers beauty ==
+
+Every Analyzers have 3 ordered steps :
+
+# Character filters (optional)
+
+e.g. exclude HTML tags like
+
+see [[analysis-htmlstrip-charfilter.html|<code>html_strip</code> character filter]]
+
+<ol start="2">
+<li>Tokenizers (mandatory)</li></ol>
+
+breaks up the string into individual terms or tokens
+
+<code>standard</code> =&gt; on word boundaries
+
+<code>letter</code> =&gt; removes most punctuation
+
+<code>lowercase</code> =&gt; lowercases all terms
+
+<code>whitespace</code> =&gt; divides on any whitespace character.
+
+<code>uax_url_email</code> =&gt; recognises URLs and email addresses as single tokens
+
+<code>ngram</code> =&gt; break up text into words e.g. quick → [qu, ui, ic, ck].
+
+<code>edge_ngram</code> =&gt; n-grams of word anchored to the word start, e.g. quick → [q, qu, qui, quic, quick]
+
+<code>keyword</code> =&gt; input == output, to combine with token filters like <code>lowercase</code>
+
+<code>pattern</code> =&gt; match a regex as word separator
+
+<code>simple_pattern</code> =&gt; match a restricted subset of regular expression
+
+<code>simple_pattern_split</code> =&gt; same as the simple_pattern + splits at matches rather than returning the matches as terms
+
+<code>path_hierarchy</code> =&gt; take a hierarchical value like a filesystem path e.g. /foo/bar/baz → [/foo, /foo/bar, /foo/bar/baz ]
+
+&quot;pattern tokenizer&quot; match on a regular expression
+
+<ol start="3">
+<li>Token filters ()</li></ol>
+
+To change, add, or remove tokens.
+
+e.g. diacritics <code>&quot;très&quot;</code> into <code>&quot;tres&quot;</code>
+
+=&gt; [[analysis-asciifolding-tokenfilter.html|<code>ascii_folding</code> filter]]
+
+e.g. partial matching or autocomplete
+
+=&gt; [[analysis-ngram-tokenfilter.html|<code>ngram</code> filter]]
+
+[https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-tokenfilters.html Exhaustive list]
+
+Interresting token filters
+
+<code>length</code> =&gt; take a min &amp; max value for word length
+
+<code>lowercase</code>
+
+<code>uppercase</code>
+
+<code>ngram</code> &amp;&amp; Edge NGram =&gt; min_gram (default: 1), max_gram (default: 2)
+
+<code>shingle</code> =&gt; creates combinations of tokens as a single token
+
+<code>stop</code> =&gt; removes stop words
+
+<code>word</code> Delimiter
+
+<code>stemmer</code> =&gt; to call different languages
+
+<code>kstem</code> =&gt; high performance filter for english
+
+<code>synonym</code> =&gt; using a configuration file
+
+<code>reverse</code>
+
+<code>elision</code> =&gt; removes elisions &quot;l’avion&quot; =&gt; &quot;avion&quot;
+
+<code>truncate</code> =&gt; truncate tokens into a specific length
+
+<code>pattern</code> Capture =&gt; Warning : Beware of Pathological Regular Expressions
+
+<code>trim</code>
+
+<code>limit</code> Token Count
+
+<code>common</code> Grams =&gt; alternative to the Stop Token Filter to not completely ignore common terms.
+
+<pre>&quot;the quick brown is a fox&quot; = &quot;the&quot;, &quot;the_quick&quot;, &quot;quick&quot;, &quot;brown&quot;, &quot;brown_is&quot;, &quot;is_a&quot;, &quot;a_`fox`&quot;, &quot;fox&quot;
+</pre>
+<code>keep</code> Words
+
+<code>keep</code> Types =&gt; extract_numbers: { type: &quot;keep_types&quot;, types: [ &quot;<NUM>&quot; ] }
+
+<code>classic</code> =&gt; optional post-processing
+
+<code>decimal</code> Digit =&gt; filter folds unicode digits to 0-9
+
+== Assign the Analyzer ==
+
+to an elastic index with <code>settings</code> <code>analysis</code> keys :
+
+<pre>
+PUT /my_index
+
+
+
+settings:
+
+  analysis:
+
+    char_filter:
+
+      emoticons:
+
+        type: &quot;mapping&quot;
+
+        mappings: [ &quot;:) =&gt; _happy_&quot;, &quot;:( =&gt; _sad_&quot; ]
+
+      my_char_filter:
+
+        type: &quot;pattern_replace&quot;,
+
+        pattern: &quot;(?&lt;=\\p{Lower})(?=\\p{Upper})&quot;,
+
+        replacement: &quot; &quot;    filter:
+
+      my_stopwords:
+
+        type: &quot;stop&quot;,
+
+        stopwords: [ &quot;the&quot;, &quot;a&quot; ]
+
+    analyzer:
+
+      my_analyzer:
+
+        type: &quot;custom&quot;,
+
+        char_filter: [ &quot;html_strip&quot;, &quot;emoticons&quot; &quot;my_char_filter&quot; ]
+
+        tokenizer: &quot;standard&quot;
+
+        filter: [ &quot;lowercase&quot;, &quot;my_stopwords&quot; ]
+
+</pre>
+Analyzer test endpoint
+
+test with <code>my_index/_analyze</code> API
+
+<pre>
+GET /my_index/_analyze
+
+
+
+text: &quot;The quick &amp; brown fox&quot;,
+
+analyzer: &quot;my_analyzer&quot;
+
+</pre>
+== Mapping ==
+
+Objective: explain/describe to ES which field contain which datatype, use the ''type'' key
+
+Every type has its own ''mapping''
+
+mappings:
+
+tweet:
+
+<pre>properties:
+
+  date:
+
+    type: &quot;date&quot;,
+
+    format: &quot;strict_date_optional_time||epoch_millis&quot;
+
+  name:
+
+    type: &quot;string&quot;
+
+    index: &quot;not_analyzed&quot;
+
+    analyzer: &quot;my_analyzer&quot;
+</pre>
+== Rooted QueryTypes ==
+
+=== Leaf query clauses ===
+
+Leaf query clauses look for a particular value in a particular field. They can be used by themselves.
+
+ex : <code>match</code>, <code>term</code> or <code>range</code>
+
+=== Compound query clauses ===
+
+Wrap other leaf or compound queries
+
+ex : <code>bool</code>, <code>dis_max</code> or <code>constant_score</code>
+
+== Operators ==
+
+OR is spelled &quot;should&quot;
+
+AND is spelled &quot;must&quot;
+
+NOR is spelled &quot;should_not&quot;
+
+== Phrases ==
+
+For a document to be considered a(&quot;match_phrase query&quot;, &quot;documents matching a phrase&quot;)(&quot;phrase matching&quot;, &quot;criteria for matching documents&quot;) match for the phrase <code>quick brown fox</code>, the following must be true:
+
+* <code>quick</code>, <code>brown</code>, and <code>fox</code> must all appear in the field.
+* The position of <code>brown</code> must be <code>1</code> greater than the position of <code>quick</code>.
+* The position of <code>fox</code> must be <code>2</code> greater than the position of <code>quick</code>.
+
+== What is a Slop ==
+
+Used with <code>match_phrase</code>, <code>slop</code> takes a Number
+
+<pre>match_phrase_prefix:
+
+    book:
+
+        query: &quot;Ethique&quot;
+
+        slop:  10
+</pre>
+To make the query <code>fox quick</code> match <code>quick brown fox</code>, we need a <code>slop</code> of <code>3</code>:
+
+<pre>
+            Pos 1         Pos 2         Pos 3
+
+-----------------------------------------------
+
+Doc:        quick         brown         fox
+
+-----------------------------------------------
+
+Query:      fox           quick
+
+Slop 1:     fox|quick  ↵  &lt;1&gt;
+
+Slop 2:     quick      ↳  fox
+
+Slop 3:     quick                 ↳     fox
+
+</pre>
+Note that <code>fox</code> and <code>quick</code> occupy the same position in this step. Switching word order from <code>fox quick</code> to <code>quick fox</code> thus requires two steps, or a <code>slop</code> of <code>2</code>.
+
+= Annex =
+
+== Example of inventaire entities for elasticsearch index ==
+
+Within inventaire, elastic search performs searches on [https://inventaire.io/entity/wd:Q862816 entities documents]. An entity can be a work, an author or a serie of works. The Json object of an entity looks like :
+
+(in pseudo json code)
+
+For a work
+
+<pre>_id: &quot;d59e3e64f92c6340fbb10c5dcf67358e&quot;
+
+type: &quot;work&quot;
+
+labels:
+
+  en: &quot;On Television&quot;
+
+  fr: &quot;Sur la télévision&quot;
+
+claims:
+
+  wdt:P31: [ &quot;wd:Q571&quot; ]
+
+  wdt:P50: [ &quot;wd:Q156268&quot; ]
+
+uri: &quot;inv:d59e3e64f92c6340fbb10c5dcf67358e&quot;
+
+originalLang: &quot;fr&quot;
+</pre>
+For a human
+
+<pre>type: &quot;human&quot;
+
+labels:
+
+  de: &quot;Stanisław Lem&quot;
+
+  ar: &quot;ستانيسواف لم&quot;
+
+descriptions:
+
+  de: &quot;polnischer Philosoph, Essayist und Science-Fiction-Autor&quot;
+
+  en: &quot;Polish science fiction author, futurologist&quot;
+
+  it: &quot;scrittore polacco&quot;
+
+claims:
+
+  &quot;wdtP31: [ &quot;wd:Q5&quot; ]
+
+sitelinks:
+
+  afwiki: &quot;Stanisław Lem&quot;
+
+  alswiki: &quot;Stanisław Lem&quot;
+</pre>

@@ -1,0 +1,32 @@
+This page is here to provide convention for translations possibilities on the different part of the project (the app, the forge and this wiki, etc)
+
+== On Inventaire.io ==
+
+Join one or several languages team on [https://www.transifex.com/inventaire/inventaire/ the Inventaire project on Transifex] =&gt; ''Translation efforts should happen from there''
+
+=== English ===
+
+English is the source language of the project and thus has a different treatment than other languages: it isn't possible to work from Transifex as for other languages, every changes to English have to be done right from the code in the [https://github.com/inventaire/inventaire/tree/i18n server] and [http://github.com/inventaire/inventaire-client/tree/i18n client] repo '''i18n branches'''.
+
+=== French ===
+
+Voici les règles utilisées pour la traduction en français.
+
+* Non-personnification : pas de <code>mon inventaire</code>
+* Vouvoiement : <code>you</code> =&gt; <code>vous</code> / <code>your</code> =&gt; <code>votre</code> (exemple: <code>your inventory</code> =&gt; <code>votre inventaire</code>)
+* Genre optionnel : <code>friend</code> =&gt; <code>ami·e</code>
+
+=== German ===
+
+Dies sind die Regeln, die genutzt werden, um die Deutsche Übersetzung voran zu bringen. Du bist herzlich dazu eingeladen, diese zu verändern oder anzupassen. Sie sollten allerdings eingehalten werden, um die Übersetzung einheitlich zu gestalten.
+
+* <code>inventory</code> =&gt; <code>Inventar</code>
+* <code>you</code> =&gt; <code>Du</code> / <code>your</code> =&gt; <code>Deine</code> (erster Buchstabe groß, Beispiel: <code>your inventory</code> =&gt; <code>Dein Inventar</code>)
+* <code>book card</code> =&gt; <code>Bücherdatenblatt</code> (sollte angepasst werden, da die Übersetzung nicht sehr verständlich ist)
+* Nomen, die auf Personen bezogen sind (<code>friend</code>, <code>owner</code> etc.) werden mit einem <code>/</code> genutzt (<code>Freund/in</code>, <code>Besitzer/in</code> etc.)
+* ebenso geschlechtanzeigende Artikel <code>the owner</code> =&gt; <code>der/die Besitzer/in</code>
+
+== On forge ==
+
+== On this wiki ==
+

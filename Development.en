@@ -1,0 +1,25 @@
+=== Use the debugger ===
+
+# place a <code>debugger</code> somewhere in your code
+# in the terminal, run <code>node debug $(which coffee) server.coffee</code>
+# enter <code>c</code> to <code>c</code>ontinue to your breaking point, and once there, enter <code>repl</code> to get access to the variables in the current scope
+
+See [https://nodejs.org/api/debugger.html Node.js debugger documentation] for more details
+
+=== Display couchdb logs ===
+
+One easy way : open a terminal and type <code>tail -f /var/log/couchdb/couch.log</code>
+
+Another simple way is to add a configuration key in developement mode, it will pass a flag to [https://github.com/maxlath/blue-cot/blob/e9a73ea/lib/cot.js#L52-L56 bluecot] and allow couch logs to be displayed in server logs like this <code>[bluecot debug] GET http://localhost:5984/blablabla</code>
+
+* find or create the configuration file <code>inventaire/config/local.coffee</code>
+* in <code>db:</code> object add <code>debug: true</code> like this:
+
+<pre>
+module.exports =
+
+  db:
+
+    debug: true
+
+</pre>
