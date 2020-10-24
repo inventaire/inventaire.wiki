@@ -1,4 +1,8 @@
-Join one or several languages team on [the Inventaire project on Transifex](https://www.transifex.com/inventaire/inventaire/) => *Every translation efforts should happen from there now*
+This page is here to provide convention for translations possibilities on the different part of the project (the app, the forge and this wiki, etc)
+
+## On Inventaire.io
+
+Join one or several languages team on [the Inventaire project on Transifex](https://www.transifex.com/inventaire/inventaire/) => *Translation efforts should happen from there*
 
 ### English
 
@@ -8,7 +12,8 @@ English is the source language of the project and thus has a different treatment
 
 Voici les règles utilisées pour la traduction en français.
 
-* Non-personnification (pas de `mon inventaire`) et vouvoiement : `you` => `vous` / `your` => `votre` (exemple: `your inventory` => `votre inventaire`)
+* Non-personnification : pas de `mon inventaire`
+* Vouvoiement : `you` => `vous` / `your` => `votre` (exemple: `your inventory` => `votre inventaire`)
 * Genre optionnel : `friend` => `ami·e`
 
 ### German
@@ -20,3 +25,7 @@ Dies sind die Regeln, die genutzt werden, um die Deutsche Übersetzung voran zu 
 * `book card` => `Bücherdatenblatt` (sollte angepasst werden, da die Übersetzung nicht sehr verständlich ist)
 * Nomen, die auf Personen bezogen sind (`friend`, `owner` etc.) werden mit einem `/` genutzt (`Freund/in`, `Besitzer/in` etc.)
 * ebenso geschlechtanzeigende Artikel `the owner` => `der/die Besitzer/in`
+
+## On forge
+
+## On this wiki
